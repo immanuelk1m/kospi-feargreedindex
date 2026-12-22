@@ -1,17 +1,17 @@
 {
-    "ema_spread_scaled": 0.13837465337408422,
-    "mcclenllan_scaled": 0.7582831956326125,
+    "ema_spread_scaled": 0.15755339543921526,
+    "mcclenllan_scaled": 0.6832351744247305,
     "p_c_ema_scaled": 1.0,
     "vix_ema_spread_scaled": 0.7179717583648254,
-    "safe_spread_scaled": 0.5101874487141651,
+    "safe_spread_scaled": 0.6935278873503794,
     "junk_spread_scaled": 1.0,
-    "stock_strength_scaled": 0.6377614488695434,
+    "stock_strength_scaled": 0.7379274831945639,
     "ema_spread_imputed": 0,
     "mcclenllan_imputed": 0,
-    "p_c_ema_imputed": 1,
-    "vix_ema_spread_imputed": 1,
+    "p_c_ema_imputed": 0,
+    "vix_ema_spread_imputed": 0,
     "safe_spread_imputed": 0,
     "junk_spread_imputed": 0,
     "stock_strength_imputed": 0,
-    "imputed_count": 2
+    "imputed_count": 0
 }
