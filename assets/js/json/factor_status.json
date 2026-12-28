@@ -1,11 +1,11 @@
 {
-    "ema_spread_scaled": 0.07318615168213667,
-    "mcclenllan_scaled": 0.7924957152800701,
-    "p_c_ema_scaled": 0.6270659783556516,
-    "vix_ema_spread_scaled": 0.30722992661965687,
-    "safe_spread_scaled": 0.7825281496520897,
-    "junk_spread_scaled": 0.1879945036373788,
-    "stock_strength_scaled": 0.5775076269315316,
+    "ema_spread_scaled": 0.06307771085310587,
+    "mcclenllan_scaled": 0.5482740352666675,
+    "p_c_ema_scaled": 0.7001250437581188,
+    "vix_ema_spread_scaled": 0.24266895017087226,
+    "safe_spread_scaled": 0.5303380244019351,
+    "junk_spread_scaled": 0.1873285704905947,
+    "stock_strength_scaled": 0.5158415526048107,
     "ema_spread_imputed": 0,
     "mcclenllan_imputed": 0,
     "p_c_ema_imputed": 0,
@@ -14,5 +14,5 @@
     "junk_spread_imputed": 0,
     "stock_strength_imputed": 0,
     "imputed_count": 0,
-    "date": "2026-12-24"
+    "date": "2026-12-28"
 }
